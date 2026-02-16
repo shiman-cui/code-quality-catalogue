@@ -171,8 +171,7 @@ def determine_status(credits):
 переменная = 42
 some_變量 = ''",promenna = 28,Detectable,"C2401: XXX name ""XXX"" contains a non-ASCII character, consider renaming it. (non-ascii-name)（Used when the name contains at least one non-ASCII unicode character.）",WPS119 Found unicode name（Rename your entities so that they contain only ASCII symbols.）,"C2401 Argument name ""X"" contains a non-ASCII character, consider renaming it. [default]
 ",,
-"Multiple Statements on One Line	",Unclear,Typographic,"condAux = cond1 and cond2
-condRes = condAux and cond3",The code contains more than one statement on a single line.,"if ""apple"" in fruits: print(""it's there"")","if ""apple"" in fruits:
+"Multiple Statements on One Line	",Unclear,Typographic,"cGroup1	",The code contains more than one statement on a single line.,"if ""apple"" in fruits: print(""it's there"")","if ""apple"" in fruits:
     print(""it's there"")",Detectable,C0321: More than one statement on a single line (multiple-statements)（Used when more than on statement are found on the same line.）,"E702 multiple statements on one line (semicolon)（Multiple statements should not be on the same line separated by a semicolon. They should be on their own separate lines）
 E701 multiple statements on one line (colon）（Multiple statements should be on their own separate lines. This improves readability.）
 E704	Multiple statements on one line (def)（Multiple statements of a function definition should be on their own separate lines.）","E701 multiple statements on one line (colon) [default]
@@ -562,6 +561,7 @@ var2 = input()
 var3 = func1(var1, var2)
 var4 = func2(var3, var1)
 var5 = input()",Undetectable,,,,,
+
 Inconsistent Order of the Same Parameters in Different Methods,Inconsistent,Organization,Group2 (OR7),"the order of parameters in the method signatures may
 be inconsistent","def print_date(day, month, year):
     print(f""{month}-{day}-{year}"")
